@@ -1,0 +1,2 @@
+timestamp,alert_type,topic,payload_preview
+2025-09-08 11:03:54.943983,Non-JSON or Corrupted Payload,sensors/temp,{bad_json::::}

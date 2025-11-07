@@ -1,0 +1,1 @@
+{"categorical": ["topic_bucket"], "numerical": ["payload_len", "is_jsonish", "has_value", "delta_abs", "rate_1s", "rate_5s", "is_sys"]}
