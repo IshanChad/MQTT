@@ -1,3 +1,42 @@
 /dataset
 /mqtt-malaria
 /pcap_files
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.installed.cfg
+
+# Test and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Environment variables
+.env
